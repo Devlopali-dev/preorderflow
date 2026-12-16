@@ -24,9 +24,9 @@
   },
   "devDependencies": {
     "@types/bcryptjs": "^3.0.0",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@types/pg": "^8.23.1",
-    "tsx": "^4.19.1",
+    "tsx": "^4.23.16",
     "typescript": "^6.0.3"
   }
 }
