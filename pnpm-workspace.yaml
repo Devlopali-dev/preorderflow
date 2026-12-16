@@ -23,6 +23,7 @@ overrides:
   body-parser: ">=2.4.0 <3"
   webpack: ">=5.104.1"
   source-map-js: ">=1.2.2"
+  effect: ">=3.22.1 <4"
   "@nestjs/common>file-type": ">=21.3.2 <22"
   "@nestjs/cli>glob": ">=10.5.0 <11"
   "@angular-devkit/core>ajv": ">=8.18.0 <9"
