@@ -15,14 +15,14 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@modelcontextprotocol/sdk": "^1.32.3",
     "zod": "^4.6.6"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
     "tsx": "^4.23.16",
     "typescript": "^6.0.3",
-    "vite": "^8.4.2",
+    "vite": "^8.4.4",
     "vitest": "^5.1.2"
   }
 }
